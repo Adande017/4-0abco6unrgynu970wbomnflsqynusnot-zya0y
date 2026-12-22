@@ -28,6 +28,30 @@
       "created_at": "2026-12-22T18:28:21.609Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "9c4bd7aa-5c94-4d7e-8e59-0c721ac284f3",
+      "role": "user",
+      "content": "hi can you run my pc from here?",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T18:57:30.590Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "09db5b11-5f8e-4cb2-995b-e72adab66c2f",
+      "role": "agent",
+      "content": "No, I can't access or control your personal computer from here. I run inside an isolated cloud workspace for this project, so I don't have any connection to your local PC, files, or apps.\n\nWhat I **can** do is:\n- **Help you build projects here** (websites, apps, scripts, etc.) in this cloud workspace.\n- **Write commands or scripts** for you to copy and run on your PC yourself, or walk you through steps to do something on your computer.\n\nWhat are you trying to do on your PC? I'd be glad to help you figure it out!",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "9c4bd7aa-5c94-4d7e-8e59-0c721ac284f3",
+      "created_at": "2026-12-22T18:57:46.110Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
